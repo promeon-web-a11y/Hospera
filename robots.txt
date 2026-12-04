@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/img/photos/CREDITS.md
+
+Sitemap: https://hospera-gamma.vercel.app/sitemap.xml
